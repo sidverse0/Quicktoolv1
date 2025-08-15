@@ -8,6 +8,7 @@ import { LanguageProvider } from '@/hooks/use-language';
 export const metadata: Metadata = {
   title: 'Quick Tool',
   description: 'A suite of powerful tools for your daily needs.',
+  manifest: '/manifest.json',
 };
 
 export default function RootLayout({
@@ -18,9 +19,9 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning className="h-full">
       <head>
-        <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#6366F1" />
+        <meta name="theme-color" content="#ffffff" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
